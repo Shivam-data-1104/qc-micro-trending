@@ -1,5 +1,5 @@
 # QC Microbiology Data Trending: Environmental Monitoring and Water Testing
-
+![Water TVC control chart](outputs/water_tvc_PW-Loop-Outlet-2.png)
 A small, reproducible data-analysis project that shows how QC Microbiology data can be
 checked for excursions and early drift (OOT) using Python. Built by a QC Microbiologist
 to practise the kind of trending that cGMP quality systems expect.
