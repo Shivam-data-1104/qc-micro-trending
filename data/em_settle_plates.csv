@@ -1,0 +1,209 @@
+date,location,grade,cfu_per_plate,isolate,shift
+2025-01-06,Grade A - Filling zone,A,0,,Shift 2
+2025-01-13,Grade A - Filling zone,A,0,,Shift 2
+2025-01-20,Grade A - Filling zone,A,0,,Shift 1
+2025-01-27,Grade A - Filling zone,A,0,,Shift 1
+2025-02-03,Grade A - Filling zone,A,0,,Shift 3
+2025-02-10,Grade A - Filling zone,A,0,,Shift 3
+2025-02-17,Grade A - Filling zone,A,0,,Shift 2
+2025-02-24,Grade A - Filling zone,A,0,,Shift 2
+2025-03-03,Grade A - Filling zone,A,0,,Shift 2
+2025-03-10,Grade A - Filling zone,A,0,,Shift 3
+2025-03-17,Grade A - Filling zone,A,0,,Shift 1
+2025-03-24,Grade A - Filling zone,A,0,,Shift 2
+2025-03-31,Grade A - Filling zone,A,0,,Shift 1
+2025-04-07,Grade A - Filling zone,A,0,,Shift 2
+2025-04-14,Grade A - Filling zone,A,0,,Shift 1
+2025-04-21,Grade A - Filling zone,A,0,,Shift 3
+2025-04-28,Grade A - Filling zone,A,0,,Shift 3
+2025-05-05,Grade A - Filling zone,A,0,,Shift 1
+2025-05-12,Grade A - Filling zone,A,0,,Shift 2
+2025-05-19,Grade A - Filling zone,A,0,,Shift 1
+2025-05-26,Grade A - Filling zone,A,0,,Shift 2
+2025-06-02,Grade A - Filling zone,A,0,,Shift 3
+2025-06-09,Grade A - Filling zone,A,0,,Shift 1
+2025-06-16,Grade A - Filling zone,A,0,,Shift 2
+2025-06-23,Grade A - Filling zone,A,0,,Shift 3
+2025-06-30,Grade A - Filling zone,A,0,,Shift 2
+2025-07-07,Grade A - Filling zone,A,0,,Shift 3
+2025-07-14,Grade A - Filling zone,A,1,Bacillus spp.,Shift 2
+2025-07-21,Grade A - Filling zone,A,0,,Shift 3
+2025-07-28,Grade A - Filling zone,A,0,,Shift 3
+2025-08-04,Grade A - Filling zone,A,0,,Shift 3
+2025-08-11,Grade A - Filling zone,A,0,,Shift 1
+2025-08-18,Grade A - Filling zone,A,0,,Shift 3
+2025-08-25,Grade A - Filling zone,A,0,,Shift 1
+2025-09-01,Grade A - Filling zone,A,0,,Shift 3
+2025-09-08,Grade A - Filling zone,A,0,,Shift 2
+2025-09-15,Grade A - Filling zone,A,0,,Shift 2
+2025-09-22,Grade A - Filling zone,A,0,,Shift 2
+2025-09-29,Grade A - Filling zone,A,0,,Shift 1
+2025-10-06,Grade A - Filling zone,A,0,,Shift 1
+2025-10-13,Grade A - Filling zone,A,0,,Shift 3
+2025-10-20,Grade A - Filling zone,A,0,,Shift 2
+2025-10-27,Grade A - Filling zone,A,0,,Shift 2
+2025-11-03,Grade A - Filling zone,A,0,,Shift 2
+2025-11-10,Grade A - Filling zone,A,0,,Shift 2
+2025-11-17,Grade A - Filling zone,A,0,,Shift 1
+2025-11-24,Grade A - Filling zone,A,0,,Shift 1
+2025-12-01,Grade A - Filling zone,A,0,,Shift 2
+2025-12-08,Grade A - Filling zone,A,0,,Shift 3
+2025-12-15,Grade A - Filling zone,A,0,,Shift 1
+2025-12-22,Grade A - Filling zone,A,0,,Shift 2
+2025-12-29,Grade A - Filling zone,A,0,,Shift 2
+2025-01-06,Grade B - Background,B,1,Micrococcus luteus,Shift 2
+2025-01-13,Grade B - Background,B,0,,Shift 3
+2025-01-20,Grade B - Background,B,0,,Shift 1
+2025-01-27,Grade B - Background,B,1,Staphylococcus epidermidis,Shift 1
+2025-02-03,Grade B - Background,B,0,,Shift 3
+2025-02-10,Grade B - Background,B,1,Micrococcus luteus,Shift 1
+2025-02-17,Grade B - Background,B,0,,Shift 3
+2025-02-24,Grade B - Background,B,0,,Shift 2
+2025-03-03,Grade B - Background,B,0,,Shift 2
+2025-03-10,Grade B - Background,B,3,Pseudomonas spp.,Shift 1
+2025-03-17,Grade B - Background,B,2,Staphylococcus epidermidis,Shift 1
+2025-03-24,Grade B - Background,B,1,Staphylococcus epidermidis,Shift 1
+2025-03-31,Grade B - Background,B,0,,Shift 3
+2025-04-07,Grade B - Background,B,0,,Shift 2
+2025-04-14,Grade B - Background,B,2,Micrococcus luteus,Shift 1
+2025-04-21,Grade B - Background,B,1,Staphylococcus epidermidis,Shift 2
+2025-04-28,Grade B - Background,B,0,,Shift 3
+2025-05-05,Grade B - Background,B,0,,Shift 1
+2025-05-12,Grade B - Background,B,0,,Shift 2
+2025-05-19,Grade B - Background,B,0,,Shift 1
+2025-05-26,Grade B - Background,B,1,Penicillium spp.,Shift 3
+2025-06-02,Grade B - Background,B,0,,Shift 2
+2025-06-09,Grade B - Background,B,1,Pseudomonas spp.,Shift 2
+2025-06-16,Grade B - Background,B,1,Micrococcus luteus,Shift 2
+2025-06-23,Grade B - Background,B,0,,Shift 2
+2025-06-30,Grade B - Background,B,1,Staphylococcus epidermidis,Shift 3
+2025-07-07,Grade B - Background,B,0,,Shift 2
+2025-07-14,Grade B - Background,B,0,,Shift 2
+2025-07-21,Grade B - Background,B,0,,Shift 2
+2025-07-28,Grade B - Background,B,1,Micrococcus luteus,Shift 3
+2025-08-04,Grade B - Background,B,0,,Shift 2
+2025-08-11,Grade B - Background,B,0,,Shift 3
+2025-08-18,Grade B - Background,B,1,Corynebacterium spp.,Shift 1
+2025-08-25,Grade B - Background,B,1,Staphylococcus epidermidis,Shift 1
+2025-09-01,Grade B - Background,B,1,Corynebacterium spp.,Shift 2
+2025-09-08,Grade B - Background,B,0,,Shift 3
+2025-09-15,Grade B - Background,B,1,Micrococcus luteus,Shift 3
+2025-09-22,Grade B - Background,B,1,Staphylococcus epidermidis,Shift 1
+2025-09-29,Grade B - Background,B,0,,Shift 3
+2025-10-06,Grade B - Background,B,3,Micrococcus luteus,Shift 3
+2025-10-13,Grade B - Background,B,7,Corynebacterium spp.,Shift 2
+2025-10-20,Grade B - Background,B,0,,Shift 2
+2025-10-27,Grade B - Background,B,0,,Shift 3
+2025-11-03,Grade B - Background,B,0,,Shift 3
+2025-11-10,Grade B - Background,B,1,Staphylococcus epidermidis,Shift 1
+2025-11-17,Grade B - Background,B,0,,Shift 3
+2025-11-24,Grade B - Background,B,0,,Shift 2
+2025-12-01,Grade B - Background,B,1,Staphylococcus epidermidis,Shift 2
+2025-12-08,Grade B - Background,B,2,Staphylococcus epidermidis,Shift 3
+2025-12-15,Grade B - Background,B,0,,Shift 1
+2025-12-22,Grade B - Background,B,0,,Shift 1
+2025-12-29,Grade B - Background,B,0,,Shift 3
+2025-01-06,Grade C - Prep room,C,7,Staphylococcus epidermidis,Shift 2
+2025-01-13,Grade C - Prep room,C,7,Micrococcus luteus,Shift 3
+2025-01-20,Grade C - Prep room,C,5,Penicillium spp.,Shift 3
+2025-01-27,Grade C - Prep room,C,3,Corynebacterium spp.,Shift 3
+2025-02-03,Grade C - Prep room,C,8,Bacillus spp.,Shift 3
+2025-02-10,Grade C - Prep room,C,5,Staphylococcus epidermidis,Shift 3
+2025-02-17,Grade C - Prep room,C,6,Staphylococcus epidermidis,Shift 2
+2025-02-24,Grade C - Prep room,C,1,Staphylococcus epidermidis,Shift 1
+2025-03-03,Grade C - Prep room,C,4,Staphylococcus epidermidis,Shift 3
+2025-03-10,Grade C - Prep room,C,4,Staphylococcus epidermidis,Shift 2
+2025-03-17,Grade C - Prep room,C,4,Staphylococcus epidermidis,Shift 1
+2025-03-24,Grade C - Prep room,C,7,Bacillus spp.,Shift 3
+2025-03-31,Grade C - Prep room,C,8,Staphylococcus epidermidis,Shift 2
+2025-04-07,Grade C - Prep room,C,5,Bacillus spp.,Shift 2
+2025-04-14,Grade C - Prep room,C,11,Bacillus spp.,Shift 1
+2025-04-21,Grade C - Prep room,C,6,Penicillium spp.,Shift 1
+2025-04-28,Grade C - Prep room,C,9,Bacillus spp.,Shift 1
+2025-05-05,Grade C - Prep room,C,9,Staphylococcus epidermidis,Shift 1
+2025-05-12,Grade C - Prep room,C,8,Micrococcus luteus,Shift 2
+2025-05-19,Grade C - Prep room,C,6,Penicillium spp.,Shift 1
+2025-05-26,Grade C - Prep room,C,9,Bacillus spp.,Shift 1
+2025-06-02,Grade C - Prep room,C,3,Micrococcus luteus,Shift 3
+2025-06-09,Grade C - Prep room,C,8,Staphylococcus epidermidis,Shift 2
+2025-06-16,Grade C - Prep room,C,4,Staphylococcus epidermidis,Shift 3
+2025-06-23,Grade C - Prep room,C,5,Staphylococcus epidermidis,Shift 1
+2025-06-30,Grade C - Prep room,C,8,Corynebacterium spp.,Shift 1
+2025-07-07,Grade C - Prep room,C,2,Micrococcus luteus,Shift 2
+2025-07-14,Grade C - Prep room,C,6,Pseudomonas spp.,Shift 3
+2025-07-21,Grade C - Prep room,C,3,Penicillium spp.,Shift 2
+2025-07-28,Grade C - Prep room,C,4,Corynebacterium spp.,Shift 3
+2025-08-04,Grade C - Prep room,C,9,Micrococcus luteus,Shift 3
+2025-08-11,Grade C - Prep room,C,3,Staphylococcus epidermidis,Shift 2
+2025-08-18,Grade C - Prep room,C,7,Staphylococcus epidermidis,Shift 1
+2025-08-25,Grade C - Prep room,C,9,Micrococcus luteus,Shift 2
+2025-09-01,Grade C - Prep room,C,11,Staphylococcus epidermidis,Shift 1
+2025-09-08,Grade C - Prep room,C,4,Staphylococcus epidermidis,Shift 1
+2025-09-15,Grade C - Prep room,C,5,Bacillus spp.,Shift 3
+2025-09-22,Grade C - Prep room,C,9,Staphylococcus epidermidis,Shift 1
+2025-09-29,Grade C - Prep room,C,8,Micrococcus luteus,Shift 3
+2025-10-06,Grade C - Prep room,C,5,Penicillium spp.,Shift 2
+2025-10-13,Grade C - Prep room,C,5,Staphylococcus epidermidis,Shift 1
+2025-10-20,Grade C - Prep room,C,10,Corynebacterium spp.,Shift 1
+2025-10-27,Grade C - Prep room,C,12,Staphylococcus epidermidis,Shift 1
+2025-11-03,Grade C - Prep room,C,5,Staphylococcus epidermidis,Shift 1
+2025-11-10,Grade C - Prep room,C,19,Corynebacterium spp.,Shift 2
+2025-11-17,Grade C - Prep room,C,9,Micrococcus luteus,Shift 2
+2025-11-24,Grade C - Prep room,C,6,Bacillus spp.,Shift 3
+2025-12-01,Grade C - Prep room,C,8,Micrococcus luteus,Shift 3
+2025-12-08,Grade C - Prep room,C,12,Micrococcus luteus,Shift 3
+2025-12-15,Grade C - Prep room,C,12,Corynebacterium spp.,Shift 3
+2025-12-22,Grade C - Prep room,C,9,Staphylococcus epidermidis,Shift 3
+2025-12-29,Grade C - Prep room,C,10,Penicillium spp.,Shift 2
+2025-01-06,Grade D - Corridor,D,10,Micrococcus luteus,Shift 2
+2025-01-13,Grade D - Corridor,D,12,Staphylococcus epidermidis,Shift 3
+2025-01-20,Grade D - Corridor,D,16,Micrococcus luteus,Shift 2
+2025-01-27,Grade D - Corridor,D,14,Micrococcus luteus,Shift 3
+2025-02-03,Grade D - Corridor,D,7,Staphylococcus epidermidis,Shift 1
+2025-02-10,Grade D - Corridor,D,15,Micrococcus luteus,Shift 2
+2025-02-17,Grade D - Corridor,D,14,Penicillium spp.,Shift 2
+2025-02-24,Grade D - Corridor,D,12,Micrococcus luteus,Shift 1
+2025-03-03,Grade D - Corridor,D,17,Bacillus spp.,Shift 1
+2025-03-10,Grade D - Corridor,D,11,Staphylococcus epidermidis,Shift 1
+2025-03-17,Grade D - Corridor,D,19,Micrococcus luteus,Shift 1
+2025-03-24,Grade D - Corridor,D,17,Micrococcus luteus,Shift 3
+2025-03-31,Grade D - Corridor,D,17,Micrococcus luteus,Shift 1
+2025-04-07,Grade D - Corridor,D,14,Staphylococcus epidermidis,Shift 1
+2025-04-14,Grade D - Corridor,D,23,Staphylococcus epidermidis,Shift 1
+2025-04-21,Grade D - Corridor,D,7,Micrococcus luteus,Shift 1
+2025-04-28,Grade D - Corridor,D,12,Staphylococcus epidermidis,Shift 2
+2025-05-05,Grade D - Corridor,D,10,Micrococcus luteus,Shift 2
+2025-05-12,Grade D - Corridor,D,13,Staphylococcus epidermidis,Shift 2
+2025-05-19,Grade D - Corridor,D,14,Micrococcus luteus,Shift 3
+2025-05-26,Grade D - Corridor,D,11,Staphylococcus epidermidis,Shift 3
+2025-06-02,Grade D - Corridor,D,16,Staphylococcus epidermidis,Shift 2
+2025-06-09,Grade D - Corridor,D,21,Micrococcus luteus,Shift 3
+2025-06-16,Grade D - Corridor,D,9,Staphylococcus epidermidis,Shift 3
+2025-06-23,Grade D - Corridor,D,20,Staphylococcus epidermidis,Shift 3
+2025-06-30,Grade D - Corridor,D,8,Staphylococcus epidermidis,Shift 1
+2025-07-07,Grade D - Corridor,D,15,Corynebacterium spp.,Shift 2
+2025-07-14,Grade D - Corridor,D,19,Staphylococcus epidermidis,Shift 1
+2025-07-21,Grade D - Corridor,D,13,Pseudomonas spp.,Shift 1
+2025-07-28,Grade D - Corridor,D,18,Corynebacterium spp.,Shift 2
+2025-08-04,Grade D - Corridor,D,15,Micrococcus luteus,Shift 2
+2025-08-11,Grade D - Corridor,D,7,Micrococcus luteus,Shift 1
+2025-08-18,Grade D - Corridor,D,17,Bacillus spp.,Shift 3
+2025-08-25,Grade D - Corridor,D,19,Staphylococcus epidermidis,Shift 1
+2025-09-01,Grade D - Corridor,D,9,Staphylococcus epidermidis,Shift 3
+2025-09-08,Grade D - Corridor,D,15,Penicillium spp.,Shift 2
+2025-09-15,Grade D - Corridor,D,19,Bacillus spp.,Shift 1
+2025-09-22,Grade D - Corridor,D,6,Staphylococcus epidermidis,Shift 1
+2025-09-29,Grade D - Corridor,D,11,Staphylococcus epidermidis,Shift 2
+2025-10-06,Grade D - Corridor,D,15,Bacillus spp.,Shift 2
+2025-10-13,Grade D - Corridor,D,17,Corynebacterium spp.,Shift 3
+2025-10-20,Grade D - Corridor,D,13,Staphylococcus epidermidis,Shift 3
+2025-10-27,Grade D - Corridor,D,18,Micrococcus luteus,Shift 3
+2025-11-03,Grade D - Corridor,D,19,Bacillus spp.,Shift 1
+2025-11-10,Grade D - Corridor,D,10,Corynebacterium spp.,Shift 3
+2025-11-17,Grade D - Corridor,D,10,Bacillus spp.,Shift 3
+2025-11-24,Grade D - Corridor,D,19,Micrococcus luteus,Shift 1
+2025-12-01,Grade D - Corridor,D,15,Penicillium spp.,Shift 3
+2025-12-08,Grade D - Corridor,D,8,Corynebacterium spp.,Shift 2
+2025-12-15,Grade D - Corridor,D,13,Bacillus spp.,Shift 1
+2025-12-22,Grade D - Corridor,D,15,Bacillus spp.,Shift 2
+2025-12-29,Grade D - Corridor,D,14,Micrococcus luteus,Shift 3
